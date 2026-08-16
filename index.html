@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>a very important question</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="floaters" id="floaters"></div>
+
+  <main class="stage">
+
+    <!-- Screen 1: The Ask -->
+    <section class="card active" data-screen="1">
+      <div class="icon-badge">💌</div>
+      <h1>🌸 Will you go on a date with me? 🌸</h1>
+      <div class="button-row">
+        <button class="btn btn-yes" id="yesBtn1">YES ♥</button>
+        <button class="btn btn-no" id="noBtn">no 🐾</button>
+      </div>
+    </section>
+
+    <!-- Screen 2: The Shock -->
+    <section class="card" data-screen="2">
+      <div class="icon-badge icon-badge-red">😭</div>
+      <h1>WAIT YOU ACTUALLY SAID YES??</h1>
+      <p class="subtext">I was so ready for you to say no 😅</p>
+      <button class="btn btn-pink" id="okBtn">okay okay! →</button>
+    </section>
+
+    <!-- Screen 3: Pick a date/time -->
+    <section class="card" data-screen="3">
+      <div class="icon-badge">📅🐾</div>
+      <h1 class="h-serif">So... when are you free?</h1>
+
+      <label class="field-label" for="dateInput">Pick a Day 📅</label>
+      <input class="field" type="date" id="dateInput" />
+
+      <label class="field-label" for="timeInput">What Time? ⏰</label>
+      <select class="field" id="timeInput">
+        <option value="" selected disabled>Select a time...</option>
+        <option>12:00 PM</option>
+        <option>1:00 PM</option>
+        <option>3:00 PM</option>
+        <option>5:00 PM</option>
+        <option>6:00 PM</option>
+        <option>7:00 PM</option>
+        <option>8:00 PM</option>
+      </select>
+
+      <button class="btn btn-pink btn-wide" id="setDateBtn" disabled>set the date! ♥</button>
+    </section>
+
+    <!-- Screen 4: Food vibe -->
+    <section class="card" data-screen="4">
+      <h1 class="h-serif">What are we feeling? 🍽️✨</h1>
+      <p class="subtext">pick your vibe</p>
+      <div class="food-grid" id="foodGrid">
+        <button class="food-tile" data-food="Pizza"><span>🍕</span>Pizza</button>
+        <button class="food-tile" data-food="Sushi"><span>🍣</span>Sushi</button>
+        <button class="food-tile" data-food="Burgers"><span>🍔</span>Burgers</button>
+        <button class="food-tile" data-food="Pasta"><span>🍝</span>Pasta</button>
+        <button class="food-tile" data-food="Tacos"><span>🌮</span>Tacos</button>
+        <button class="food-tile" data-food="Ramen"><span>🍜</span>Ramen</button>
+      </div>
+      <button class="btn btn-pink btn-wide" id="foodNextBtn" disabled>let's go! →</button>
+    </section>
+
+    <!-- Screen 5: Accept -->
+    <section class="card" data-screen="5">
+      <h1 class="h-serif" id="acceptHeadline">glad you didn't say no. be ready, I'm coming to get you 🚗</h1>
+      <p class="subtext italic">P.S. normal people text. I made a website for you.<br />no big deal.</p>
+      <div class="hearts">♥ ♥ ♥ ♥ ♥</div>
+      <button class="btn btn-pink btn-wide" id="acceptBtn">ok I accept 💌</button>
+    </section>
+
+    <!-- Screen 6: The joke fee -->
+    <section class="card" data-screen="6">
+      <div class="icon-badge icon-badge-red">💳</div>
+      <h1 class="h-serif">one small fee</h1>
+      <p class="subtext">to confirm your acceptance of this date, please complete the following transaction. totally normal. everyone does this.</p>
+      <div class="fee-box">
+        <div class="fee-row">
+          <span>Date Agreement™</span>
+          <span class="fee-price">$499</span>
+        </div>
+        <div class="fee-fine">one-time fee • non-refundable • absolutely worth it</div>
+      </div>
+      <button class="btn btn-pink btn-wide" id="payBtn">pay $499 &amp; confirm 💌</button>
+      <button class="btn-link" id="goBackBtn">go back</button>
+    </section>
+
+    <!-- Screen 7: Gotcha reveal -->
+    <section class="card" data-screen="7">
+      <div class="icon-badge">😂</div>
+      <h1 class="h-serif">gotcha!</h1>
+      <p class="subtext">relax, no money needed. that would be insane.<br />just show up looking cute.</p>
+      <button class="btn btn-pink btn-wide" id="gotchaBtn">continue →</button>
+    </section>
+
+    <!-- Screen 8: Final confirmation -->
+    <section class="card" data-screen="8">
+      <div class="icon-badge">🎉</div>
+      <h1 class="h-serif">it's a date!</h1>
+      <div class="summary" id="summaryBox"></div>
+      <p class="subtext">see you soon 💌</p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
